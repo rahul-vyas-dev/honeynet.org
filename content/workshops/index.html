@@ -42,6 +42,39 @@ title: Workshops
         background-color: var(--bs-primary);
         color: var(--bs-dark);
     }
+    a {
+  position: relative;
+  display: inline-block;
+  color: #1a1a1a;
+  text-decoration: none;
+  padding: 4px 8px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  overflow: hidden;
+}
+
+a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: #e6f0ff; /* soft blue background */
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+  z-index: -1;
+  border-radius: 4px;
+}
+
+a:hover {
+  color: #0d6efd; /* highlight text color */
+}
+
+a:hover::before {
+  transform: translateY(0);
+}
+
 </style>
 <div id="workshops">
     <a class="active" href="https://prague2025.honeynet.org/"><span>2025</span> Prague</a>
